@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>カップルバンク</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>
+    <h1>カップルバンク</h1>
+</header>
+
+<main class="container">
+
+    <!-- 残高表示 -->
+    <section class="balance-card">
+        <h2>現在の残高</h2>
+        <p id="total-balance">0円</p>
+
+        <div class="balance-circles">
+            <div class="circle takeru">
+                <p>TAKERU</p>
+                <p id="takeru-balance">0円</p>
+            </div>
+            <div class="circle miyuu">
+                <p>MIYUU</p>
+                <p id="miyuu-balance">0円</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 入力フォーム -->
+    <section class="card">
+        <h2>新規追加</h2>
+
+        <label>種類</label>
+        <select id="type">
+            <option value="saving">貯金</option>
+            <option value="spending">支出</option>
+        </select>
+
+        <label>日付</label>
+        <input type="date" id="date">
+
+        <label>タイトル</label>
+        <input type="text" id="title">
+
+        <label>TAKERU</label>
+        <input type="number" id="takeru" value="0">
+
+        <label>MIYUU</label>
+        <input type="number" id="miyuu" value="0">
+
+        <label>共同</label>
+        <input type="number" id="shared" value="0">
+
+        <label>メモ</label>
+        <textarea id="memo"></textarea>
+
+        <button id="add-btn">追加</button>
+    </section>
+
+    <!-- 履歴（検索付き） -->
+    <section class="card">
+        <h2>履歴</h2>
+
+        <!-- 🔍 絞り込みフォーム -->
+        <div class="filter-area">
+            <input type="text" id="search-title" placeholder="タイトルで検索（例：WBC）">
+            <input type="month" id="search-month">
+            <button onclick="applyFilter()">検索</button>
+            <button onclick="resetFilter()">リセット</button>
+        </div>
+
+        <ul id="records-list"></ul>
+    </section>
+
+    <div class="link-area">
+        <a href="/stats">▶ 月別集計ページへ</a>
+    </div>
+
+</main>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,213 @@
+/* ------------------------------
+   全体
+------------------------------ */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    background: #f0f6ff;
+    color: #333;
+}
+
+header {
+    background: #1e6fff;
+    color: white;
+    padding: 18px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.container {
+    width: 92%;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* ------------------------------
+   カード
+------------------------------ */
+.card, .balance-card {
+    background: white;
+    padding: 18px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.card h2, .balance-card h2 {
+    margin-top: 0;
+    color: #1e6fff;
+}
+
+
+/* ------------------------------
+   入力フォーム
+------------------------------ */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #bcd3ff;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #f8fbff;
+}
+
+textarea {
+    height: 70px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #1e6fff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1557d8;
+}
+
+
+/* ------------------------------
+   残高サークル
+------------------------------ */
+.balance-circles {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+}
+
+.circle.takeru {
+    background: #1e6fff;
+}
+
+.circle.miyuu {
+    background: #ff6fb0;
+}
+
+#total-balance {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+}
+
+
+/* ------------------------------
+   履歴リスト
+------------------------------ */
+#records-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#records-list li {
+    background: #f8fbff;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border-left: 6px solid #1e6fff;
+}
+
+#records-list li.spending {
+    border-left: 6px solid #ff4d6d;
+}
+
+.record-main span {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 3px;
+}
+
+.record-main strong {
+    font-size: 17px;
+    display: block;
+    margin: 6px 0;
+}
+
+.memo {
+    font-size: 13px;
+    color: #666;
+    margin-top: 6px;
+}
+
+.record-actions {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.record-actions button {
+    flex: 1;
+    padding: 10px;
+    font-size: 14px;
+}
+
+
+/* ------------------------------
+   検索フォーム
+------------------------------ */
+.filter-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.filter-area input {
+    flex: 1;
+}
+
+.filter-area button {
+    flex: 0.4;
+}
+
+
+/* ------------------------------
+   リンク
+------------------------------ */
+.link-area {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.link-area a {
+    color: #1e6fff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.link-area a:hover {
+    text-decoration: underline;
+}
